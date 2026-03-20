@@ -1,2 +1,3 @@
-# open-marketplace-giqz
-A online marketplace platform for modern development workflows
+# Open Marketplace Giqz
+
+A online marketplace platform for modern development workflows.
